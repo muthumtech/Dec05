@@ -23,6 +23,7 @@ def calculate_average(numbers: list[float]) -> float:
 
 def main():
     # 1. Greeting example
+    # 2. Greeting example
     user_name = "Alex"
     print(greet_user(user_name))
 
