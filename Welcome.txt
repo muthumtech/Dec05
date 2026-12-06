@@ -1,2 +1,2 @@
 Local workspace to git repo
-Bakend changes for DB team
+Bakend changes for DB team + required
